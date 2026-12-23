@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UG_Metaliferrousn - Q&A</title>
+    <style>
+        :root {
+            --bg-page: #eef2f7;
+            --card-bg: #ffffff;
+            --q-bg: #f8fafc;
+            --q-hover: #eef4fb;
+            --q-active-bg: #e0ecfa;
+            --accent: #1d4ed8;
+            --text-main: #0f172a;
+            --text-muted: #475569;
+            --border-color: #cbd5e1;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-page);
+            color: var(--text-main);
+            padding: 18px 14px 36px;
+            display: flex;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 640px;
+        }
+
+        /* मॉडर्न हेडर */
+        .header-box {
+            background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+            color: #ffffff;
+            text-align: center;
+            padding: 18px 20px;
+            margin-bottom: 16px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(29, 78, 216, 0.18);
+        }
+
+        .header-box h1 {
+            font-size: 1.45rem;
+            font-weight: 700;
+            letter-spacing: 0.3px;
+        }
+
+        .header-box p {
+            font-size: 0.85rem;
+            opacity: 0.9;
+            margin-top: 4px;
+        }
+
+        /* सर्च सेक्शन (मौजूदा थीम के अनुसार) */
+        .search-box {
+            margin-bottom: 16px;
+            position: relative;
+        }
+
+        .search-input {
+            width: 100%;
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            padding: 12px 16px;
+            font-size: 0.95rem;
+            color: var(--text-main);
+            box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+            outline: none;
+            transition: border-color 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .search-input::placeholder {
+            color: var(--text-muted);
+        }
+
+        .search-input:focus {
+            border-color: var(--accent);
+            box-shadow: 0 4px 12px rgba(29, 78, 216, 0.12);
+        }
+
+        .no-results {
+            text-align: center;
+            color: var(--text-muted);
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            padding: 20px;
+            font-size: 0.95rem;
+            display: none;
+        }
+
+        /* हर प्रश्न-उत्तर कार्ड */
+        .faq-item {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            margin-bottom: 12px;
+            box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+            overflow: hidden;
+            transition: box-shadow 0.25s ease, border-color 0.25s ease;
+        }
+
+        .faq-item.active {
+            border-color: var(--accent);
+            box-shadow: 0 6px 16px rgba(29, 78, 216, 0.12);
+        }
+
+        /* प्रश्न (Dropdown बटन) */
+        .faq-question {
+            width: 100%;
+            background-color: var(--q-bg);
+            border: none;
+            text-align: left;
+            padding: 15px 16px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            font-size: 0.98rem;
+            font-weight: 600;
+            color: var(--text-main);
+            transition: background-color 0.2s ease, color 0.2s ease;
+        }
+
+        .faq-question:hover {
+            background-color: var(--q-hover);
+        }
+
+        .faq-item.active .faq-question {
+            background-color: var(--q-active-bg);
+            color: var(--accent);
+        }
+
+        .question-text {
+            line-height: 1.45;
+        }
+
+        /* आइकॉन बैज */
+        .arrow {
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            background-color: #e2e8f0;
+            color: var(--text-muted);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.85rem;
+            flex-shrink: 0;
+            transition: transform 0.3s ease, background-color 0.25s ease, color 0.25s ease;
+        }
+
+        .faq-item.active .arrow {
+            transform: rotate(180deg);
+            background-color: var(--accent);
+            color: #ffffff;
+        }
+
+        /* उत्तर का एरिया (स्मूथ स्लाइड इफेक्ट) */
+        .faq-answer-wrapper {
+            display: grid;
+            grid-template-rows: 0fr;
+            transition: grid-template-rows 0.3s ease;
+        }
+
+        .faq-item.active .faq-answer-wrapper {
+            grid-template-rows: 1fr;
+        }
+
+        .faq-answer-inner {
+            overflow: hidden;
+        }
+
+        .faq-answer {
+            padding: 16px;
+            border-top: 1px solid #e2e8f0;
+            font-size: 0.95rem;
+            line-height: 1.65;
+            color: #1e293b;
+        }
+
+        /* उत्तर के अंदर के तत्वों की स्टाइलिंग */
+        .faq-answer p {
+            margin-bottom: 10px;
+        }
+
+        .faq-answer p:last-child {
+            margin-bottom: 0;
+        }
+
+        .faq-answer ul,
+        .faq-answer ol {
+            margin-left: 22px;
+            margin-bottom: 12px;
+        }
+
+        .faq-answer li {
+            margin-bottom: 6px;
+        }
+
+        .faq-answer table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 12px 0;
+            font-size: 0.88rem;
+            border-radius: 6px;
+            overflow: hidden;
+        }
+
+        .note-box {
+            background-color: #fffbeb;
+            border-left: 4px solid #f59e0b;
+            border-radius: 6px;
+            padding: 10px 13px;
+            margin-top: 12px;
+            color: #78350f;
+            font-size: 0.92rem;
+        }
+      
+        .table-container {
+            width: 100%;
+            overflow-x: auto;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+
+        table {
+            width: 100%;
+            min-width: 750px;
+            border-collapse: collapse;
+            font-family: Arial, sans-serif;
+        }
+
+        th, td {
+            border: 1px solid #ccc;
+            padding: 12px;
+            text-align: left;
+            line-height: 1.5;
+        }
+
+        th {
+            background-color: #e5e7eb;
+            color: #111;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9fafb;
+        }
+
+        /* छोटे मोबाइल स्क्रीन के लिए fine-tuning */
+        @media (max-width: 480px) {
+            body {
+                padding: 12px 10px 28px;
+            }
+
+            .header-box {
+                padding: 15px 14px;
+                border-radius: 10px;
+            }
+
+            .header-box h1 {
+                font-size: 1.25rem;
+            }
+
+            .search-input {
+                padding: 11px 14px;
+                font-size: 0.92rem;
+            }
+
+            .faq-question {
+                padding: 13px 14px;
+                font-size: 0.94rem;
+            }
+
+            .faq-answer {
+                padding: 14px;
+                font-size: 0.92rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header-box">
+            <h1>UG_Metaliferrousn</h1>
+            <p>Question &amp; Answer Notes</p>
+        </div>
+
+        <!-- सर्च सेक्शन -->
+        <div class="search-box">
+            <input 
+                type="text" 
+                id="searchInput" 
+                class="search-input" 
+                placeholder="प्रश्न खोजें (Search question)..."
+                oninput="filterQuestions()"
+            >
+        </div>
+
+        <div id="qa-container"></div>
+        <div id="no-results" class="no-results">कोई प्रश्न नहीं मिला।</div>
+    </div>
+
+    <script src="data.js"></script>
+    <script>
+        const container = document.getElementById('qa-container');
+        const noResultsMsg = document.getElementById('no-results');
+
+        qaData.forEach((item, index) => {
+            const faqItem = document.createElement('div');
+            faqItem.className = index === 151 ? 'faq-item unactive' : 'faq-item';
+
+            faqItem.innerHTML = `
+                <button type="button" class="faq-question" onclick="toggleFaq(this)">
+                    <span class="question-text">${item.question}</span>
+                    <span class="arrow">▼</span>
+                </button>
+                <div class="faq-answer-wrapper">
+                    <div class="faq-answer-inner">
+                        <div class="faq-answer">
+                            ${item.answer}
+                        </div>
+                    </div>
+                </div>
+            `;
+
+            container.appendChild(faqItem);
+        });
+
+        function toggleFaq(buttonEl) {
+            const currentItem = buttonEl.parentElement;
+            const isAlreadyOpen = currentItem.classList.contains('active');
+
+            // पहले सभी खुले हुए आइटम्स को बंद करें
+            document.querySelectorAll('.faq-item.active').forEach((openItem) => {
+                openItem.classList.remove('active');
+            });
+
+            // यदि क्लिक किया गया आइटम पहले से खुला नहीं था, तो उसे खोलें
+            if (!isAlreadyOpen) {
+                currentItem.classList.add('active');
+            }
+        }
+
+        // प्रश्न सर्च करने का फ़ंक्शन
+        function filterQuestions() {
+            const query = document.getElementById('searchInput').value.toLowerCase().trim();
+            const faqItems = document.querySelectorAll('.faq-item');
+            let visibleCount = 0;
+
+            faqItems.forEach((item) => {
+                const questionText = item.querySelector('.question-text').textContent.toLowerCase();
+                if (questionText.includes(query)) {
+                    item.style.display = 'block';
+                    visibleCount++;
+                } else {
+                    item.style.display = 'none';
+                    item.classList.remove('active'); // छुपे हुए कार्ड को बंद रखें
+                }
+            });
+
+            noResultsMsg.style.display = visibleCount === 0 ? 'block' : 'none';
+        }
+    </script>
+
+</body>
+</html>
