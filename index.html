@@ -259,6 +259,24 @@
             background-color: #f9fafb;
         }
 
+        /******** V.V.I POINT  ब्लिंकिंग ********/
+        .corner-blink {
+            /* position: absolute; 
+             top: 10px;        
+            right: 12px;        */
+            margin-left: 10px;
+            color: #d93025;
+            font-weight: bold;
+            animation: blink 1.5s steps(1, end) infinite;
+        }
+
+        @keyframes blink {
+            50% {
+            opacity: 0;
+            }
+        }
+        /* ************************* */
+
         /* छोटे मोबाइल स्क्रीन के लिए fine-tuning */
         @media (max-width: 480px) {
             body {
