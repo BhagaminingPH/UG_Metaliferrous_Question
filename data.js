@@ -40,7 +40,7 @@ const qaData = [
         `
     },
     {
-        question: `3. What are the characteristics of an Ideal Explosive?`,
+        question: `3. What are the characteristics of an Ideal Explosive?<span class="corner-blink">V.V.I</span>`,
         answer: `
             <ol>
                 <li>It should have high strength and sufficient energy to break rock.</li>
@@ -63,7 +63,7 @@ const qaData = [
         `
     },
     {
-        question: `4. Differentiate between Low Explosives and High Explosives.`,
+        question: `4. Differentiate between Low Explosives and High Explosives.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <ol>
                 <li><b>Reaction:</b> Low explosive deflagrates, that is burns very rapidly. High explosive detonates by shock wave.</li>
@@ -234,7 +234,7 @@ const qaData = [
         `
     },
     {
-        question: `****12. Describe the construction and working of a Plain Detonator.`,
+        question: `****12. Describe the construction and working of a Plain Detonator.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p><b>Diagram:</b></p>
             <br><br><br><br>
@@ -365,7 +365,7 @@ const qaData = [
         `
     },
     {
-        question: `****17. Classify the different types of Detonators.`,
+        question: `****17. Classify the different types of Detonators.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p><b>Diagram:</b></p>
             <br><br><br><br>
@@ -472,7 +472,7 @@ const qaData = [
         `
     },
     {
-        question: `21. Describe the procedure of Shot Firing.`,
+        question: `21. Describe the procedure of Shot Firing.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <ol>
                 <li>Only authorised shot-firer should do shot firing.</li>
@@ -604,7 +604,7 @@ const qaData = [
         `
     },
     {
-        question: `26. What is Powder Factor? Write its formula.`,
+        question: `26. What is Powder Factor? Write its formula.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p>Powder factor shows relation between quantity of explosive used and quantity of rock broken. It is used to judge blasting efficiency and cost.</p>
 
@@ -694,7 +694,7 @@ const qaData = [
         `
     },
     {
-        question: `29. What is a Misfired Shot? Write its causes.`,
+        question: `29. What is a Misfired Shot? Write its causes.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p>Misfired shot is a shot in which entire explosive charge in shot hole fails to explode after firing attempt. It is also called misfire.</p>
 
@@ -765,7 +765,7 @@ const qaData = [
     },
     
     {
-        question: `1. Compare Low Explosives and High Explosives.`,
+        question: `1. Compare Low Explosives and High Explosives.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <ol>
                 <li><b>Reaction:</b> Low explosive burns very rapidly. This is called deflagration. High explosive decomposes by detonation shock wave.</li>
@@ -788,7 +788,7 @@ const qaData = [
         `
     },
     {
-        question: `***2. Explain the construction, working and advantages of a Delay Electric Detonator.`,
+        question: `***2. Explain the construction, working and advantages of a Delay Electric Detonator.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p><b>Diagram:</b></p>
             <br><br><br><br>
@@ -836,7 +836,7 @@ const qaData = [
         `
     },
     {
-        question: `3. Write the causes of Misfire and its preventive measures.`,
+        question: `3. Write the causes of Misfire and its preventive measures.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p>Misfire means complete or partial failure of explosive charge to explode as planned.</p>
 
@@ -881,7 +881,7 @@ const qaData = [
         `
     },
     {
-        question: `***4. Explain the complete procedure of Shot Firing with a diagram.`,
+        question: `***4. Explain the complete procedure of Shot Firing with a diagram.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p><b>Diagram:</b></p>
             <br><br><br><br>
@@ -984,7 +984,7 @@ const qaData = [
         `
     },
     {
-        question: `6. Calculate the Explosive Quantity and Powder Factor with examples.`,
+        question: `6. Calculate the Explosive Quantity and Powder Factor with examples.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p>Explosive quantity is calculated from rock volume and powder factor, or from charge length and linear charge in hole.</p>
 
@@ -1034,7 +1034,7 @@ const qaData = [
         `
     },
     {
-        question: `**7. Explain the Electric Shot Firing Circuit with a diagram.`,
+        question: `**7. Explain the Electric Shot Firing Circuit with a diagram.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p><b>Diagram:</b></p>
             <br><br><br><br>
@@ -1083,7 +1083,7 @@ const qaData = [
         `
     },
     {
-        question: `8. Write the advantages and uses of Non-Electric Detonators.`,
+        question: `8. Write the advantages and uses of Non-Electric Detonators.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p>Non-electric detonator is initiated by shock wave travelling through shock tube, not by electric current through leg wires. It is commonly called NONEL type system.</p>
 
@@ -1215,7 +1215,7 @@ const qaData = [
         `
     },
     {
-        question: `6. What is the importance of Cut in Development Drivage?`,
+        question: `6. What is the importance of Cut in Development Drivage?<span class="corner-blink">V.V.I</span>`,
         answer: `
             <ol>
                 <li>Cut creates initial void or opening in solid face.</li>
@@ -1320,7 +1320,7 @@ const qaData = [
     },
     ,
     {
-        question: `***11. What is a Wedge Cut? Explain with a diagram.`,
+        question: `***11. What is a Wedge Cut? Explain with a diagram.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p><b>Diagram:</b></p>
             <br><br><br><br>
@@ -1453,7 +1453,7 @@ const qaData = [
         `
     },
     {
-        question: `17. Differentiate between Wedge Cut and Burn Cut.`,
+        question: `17. Differentiate between Wedge Cut and Burn Cut.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <ol>
                 <li><b>Hole direction:</b> Wedge cut holes are inclined towards centre. Burn cut holes are parallel to each other.</li>
@@ -1651,7 +1651,7 @@ const qaData = [
         `
     },
     {
-        question: `26. Make a comparative study of different Drilling Patterns.`,
+        question: `26. Make a comparative study of different Drilling Patterns.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <table border="1" cellpadding="5" cellspacing="0" style="width:100%; border-collapse:collapse;">
                 <tr>
@@ -1713,7 +1713,7 @@ const qaData = [
       answer: ``,
     }, 
     {
-        question: `***27. Explain the construction and working of a Jack Hammer.`,
+        question: `***27. Explain the construction and working of a Jack Hammer.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p><b>Diagram:</b></p>
             <br><br><br><br>
@@ -1963,7 +1963,7 @@ const qaData = [
         `
     },
     {
-        question: `***37. Explain the principle of the Freezing Method.`,
+        question: `***37. Explain the principle of the Freezing Method.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p><b>Diagram:</b></p>
             <br><br><br><br>
@@ -2033,7 +2033,7 @@ const qaData = [
         `
     },
     {
-        question: `****40. Explain the method of Shaft Sinking by the Cementation Process.`,
+        question: `****40. Explain the method of Shaft Sinking by the Cementation Process.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p><b>Diagram:</b></p>
             <br><br><br><br>
@@ -2097,7 +2097,7 @@ const qaData = [
         `
     },
     {
-        question: `43. What are the special methods of Shaft Sinking in difficult ground conditions?`,
+        question: `43. What are the special methods of Shaft Sinking in difficult ground conditions?<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p>Special methods are adopted in loose or unstable ground, excessively watery strata, or combination of both.</p>
             <ol>
@@ -2120,7 +2120,7 @@ const qaData = [
       answer: ``,
     },
     {
-        question: `***1. Describe Wedge Cut, Burn Cut and Coromant Cut with diagrams.`,
+        question: `***1. Describe Wedge Cut, Burn Cut and Coromant Cut with diagrams.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p>In development opening, only one free face is available. Therefore cut holes are fired first to create a cavity or second free face. Remaining holes then break towards this cavity.</p>
 
@@ -2172,7 +2172,7 @@ const qaData = [
         `
     },
     {
-        question: `****2. Compare Drag Cut, Fan Cut and Pyramid Cut.`,
+        question: `****2. Compare Drag Cut, Fan Cut and Pyramid Cut.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p><b>Diagram:</b></p>
             <br><br><br><br>
@@ -2215,7 +2215,7 @@ const qaData = [
         `
     },
     {
-        question: `****3. Explain the construction and working of a Jack Hammer.`,
+        question: `****3. Explain the construction and working of a Jack Hammer.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p><b>Diagram:</b></p>
             <br><br><br><br>
@@ -2294,7 +2294,7 @@ const qaData = [
         `
     },
     {
-        question: `*****5. Explain the working principle of a Drifter Machine.`,
+        question: `*****5. Explain the working principle of a Drifter Machine.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p><b>Diagram:</b></p>
             <br><br><br><br>
@@ -2321,7 +2321,7 @@ const qaData = [
         `
     },
     {
-        question: `*****6. Describe in detail the Shaft Sinking by the Freezing Method.`,
+        question: `*****6. Describe in detail the Shaft Sinking by the Freezing Method.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p><b>Diagram:</b></p>
             <br><br><br><br>
@@ -2354,7 +2354,7 @@ const qaData = [
         `
     },
     {
-        question: `*****7. Describe the Cementation Process of Shaft Sinking with a diagram.`,
+        question: `*****7. Describe the Cementation Process of Shaft Sinking with a diagram.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p><b>Diagram:</b></p>
             <br><br><br><br>
@@ -2393,7 +2393,7 @@ const qaData = [
         `
     },
     {
-        question: `8. Write the advantages, disadvantages and uses of the Pneumatic Caisson Method.`,
+        question: `8. Write the advantages, disadvantages and uses of the Pneumatic Caisson Method.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p>In pneumatic caisson method, lower portion of drum is converted into working chamber by partition 1.8 to 2 m above cutting shoe. Compressed air keeps back water and sand. Air lock is provided for passage of men and material.</p>
 
@@ -2434,7 +2434,7 @@ const qaData = [
         `
     },
     {
-        question: `*****9. Describe the different Drilling Patterns used in Development Openings.`,
+        question: `*****9. Describe the different Drilling Patterns used in Development Openings.<span class="corner-blink">V.V.I</span>`,
         answer: `
             <p><b>Diagram:</b></p>
             <br><br><br><br>
@@ -2734,7 +2734,7 @@ const qaData = [
     answer: ``,
   },
     {
-    question: `11. Explain the principles of Opening up a Deposit.`,
+    question: `11. Explain the principles of Opening up a Deposit.<span class="corner-blink">V.V.I</span>`,
     answer: `
       <p>Opening up a deposit means making suitable openings from the surface to reach the ore body and dividing it into blocks for systematic mining. The following principles should be considered:</p>
       <ol>
@@ -2781,7 +2781,7 @@ const qaData = [
     `
   },
   {
-    question: `****13. Describe the Alimak Raise Climber Method with a diagram.`,
+    question: `****13. Describe the Alimak Raise Climber Method with a diagram.<span class="corner-blink">V.V.I</span>`,
     answer: `
       <p><b>Diagram:</b></p>
       <br><br><br><br>
@@ -3113,7 +3113,7 @@ const qaData = [
     answer: ``,
   },
     {
-    question: `24. Classify the different Underground Haulage Systems.`,
+    question: `24. Classify the different Underground Haulage Systems.<span class="corner-blink">V.V.I</span>`,
     answer: `
       <p>Underground haulage systems can be classified as follows:</p>
       <ol>
@@ -3353,7 +3353,7 @@ const qaData = [
     `
   },
   {
-    question: `34. What are the factors affecting the selection of a Stoping Method?`,
+    question: `34. What are the factors affecting the selection of a Stoping Method?<span class="corner-blink">V.V.I</span>`,
     answer: `
       <p>The selection of a stoping method depends on the following factors:</p>
       <ol>
@@ -3508,7 +3508,7 @@ const qaData = [
     `
   },
   {
-    question: `****38. Describe the Shrinkage Stoping Method with a diagram.`,
+    question: `****38. Describe the Shrinkage Stoping Method with a diagram.<span class="corner-blink">V.V.I</span>`,
     answer: `
       <p><b>Diagram:</b></p>
       <br><br><br><br>
@@ -3537,7 +3537,7 @@ const qaData = [
     `
   },
   {
-    question: `****39. Describe the Cut and Fill Stoping Method with a diagram.`,
+    question: `****39. Describe the Cut and Fill Stoping Method with a diagram.<span class="corner-blink">V.V.I</span>`,
     answer: `
       <p><b>Diagram:</b></p>
       <br><br><br><br>
@@ -3565,7 +3565,7 @@ const qaData = [
     `
   },
   {
-    question: `40. Compare Shrinkage Stoping and Cut and Fill Stoping.`,
+    question: `40. Compare Shrinkage Stoping and Cut and Fill Stoping.<span class="corner-blink">V.V.I</span>`,
     answer: `
         <div class="table-container">
 
@@ -3645,7 +3645,7 @@ const qaData = [
     `
   },
   {
-    question: `41. Write the suitability, advantages and limitations of different Stoping Methods.`,
+    question: `41. Write the suitability, advantages and limitations of different Stoping Methods.<span class="corner-blink">V.V.I</span>`,
     answer: `
         <div class="table-container">
             <table >
@@ -3735,7 +3735,7 @@ const qaData = [
       answer: ``,
     },
     {
-    question: `****1. What is Sub-level Stoping? Explain with a diagram.`,
+    question: `****1. What is Sub-level Stoping? Explain with a diagram.<span class="corner-blink">V.V.I</span>`,
     answer: `
       <p><b>Diagram:</b></p>
       <br><br><br><br>
@@ -3846,7 +3846,7 @@ const qaData = [
     `
   },
   {
-    question: `****5. Explain the Long Hole Stoping Method with a diagram.`,
+    question: `****5. Explain the Long Hole Stoping Method with a diagram.<span class="corner-blink">V.V.I</span>`,
     answer: `
       <p><b>Diagram:</b></p>
       <br><br><br><br>
@@ -3928,7 +3928,7 @@ const qaData = [
     `
   },
   {
-    question: `8. Differentiate between Sub-level Stoping and Long Hole Stoping.`,
+    question: `8. Differentiate between Sub-level Stoping and Long Hole Stoping.<span class="corner-blink">V.V.I</span>`,
     answer: `
       <p>Both methods are closely related open stoping methods. In some mines the names are used almost synonymously. The general difference is given below:</p>
         <div class="table-container">
@@ -4147,7 +4147,7 @@ const qaData = [
     `
   },
   {
-    question: `15. Write a short note on Rock Burst.`,
+    question: `15. Write a short note on Rock Burst.<span class="corner-blink">V.V.I</span>`,
     answer: `
       <p>Rock burst is a sudden and violent failure of highly stressed brittle rock in underground mines. It occurs when elastic strain energy stored in rock is released suddenly and broken rock is thrown into the excavation.</p>
       <p>It is common in deep mines where overburden pressure and tectonic stress are high. Main causes are great depth, strong brittle rock, stress concentration around pillars and remnants, faults, irregular mining layout, large open spans and blasting disturbance.</p>
@@ -4186,7 +4186,7 @@ const qaData = [
     `
   },
   {
-    question: `17. What are the major problems of Deep Mining in Kolar Gold Mines?`,
+    question: `17. What are the major problems of Deep Mining in Kolar Gold Mines?<span class="corner-blink">V.V.I</span>`,
     answer: `
       <p>The major problems of deep mining in Kolar Gold Mines were:</p>
       <ol>
@@ -4396,7 +4396,7 @@ const qaData = [
     `
   },
   {
-    question: `24. Make a comparative study of Coal Mining and Metalliferous Mining.`,
+    question: `24. Make a comparative study of Coal Mining and Metalliferous Mining.<span class="corner-blink">V.V.I</span>`,
     answer: `
         <div class="table-container">
 
@@ -4623,7 +4623,7 @@ const qaData = [
     `
   },
   {
-    question: `27. Describe the different methods of Sampling.`,
+    question: `27. Describe the different methods of Sampling.<span class="corner-blink">V.V.I</span>`,
     answer: `
       <p>The important methods of mine sampling are:</p>
       <ol>
@@ -4942,7 +4942,7 @@ const qaData = [
     `
   },
   {
-    question: `36. What is Ore Reserve? How is it estimated?`,
+    question: `36. What is Ore Reserve? How is it estimated?<span class="corner-blink">V.V.I</span>`,
     answer: `
       <p><b>Ore reserve</b> is that part of mineral deposit which is proved by exploration and can be mined economically at present price and cost, after allowing for mining loss and dilution.</p>
       <p>Ore reserve is generally expressed as tonnage and average grade, for example 5 million tonnes at 1.8% Cu.</p>
@@ -5114,7 +5114,7 @@ const qaData = [
     `
   },
   {
-    question: `40. Solve numerical problems on Ore Reserve Estimation (Frequently asked in examinations).`,
+    question: `40. Solve numerical problems on Ore Reserve Estimation (Frequently asked in examinations).<span class="corner-blink">V.V.I</span>`,
     answer: `
       <p><b>Problem 1: Average grade of drill hole</b></p>
       <p>A drill hole gives 1.2 m at 2.5% Cu, 0.8 m at 4.0% Cu and 2.0 m at 1.5% Cu. Calculate average grade.</p>
@@ -5176,7 +5176,7 @@ const qaData = [
       answer: ``,
     },
   {
-    question: `1. Sub-level Stoping with neat sketch.`,
+    question: `1. Sub-level Stoping with neat sketch.<span class="corner-blink">V.V.I</span>`,
     answer: `
       <p><b>Sub-level stoping</b> is an open stoping method in which ore is drilled and blasted from small horizontal drives, called sub-levels, made between two main levels. Broken ore falls by gravity to drawpoints at the bottom of the stope.</p>
       <p><b>Diagram:</b></p>
@@ -5224,7 +5224,7 @@ const qaData = [
     `
   },
   {
-    question: `2. Long Hole Stoping with neat sketch.`,
+    question: `2. Long Hole Stoping with neat sketch.<span class="corner-blink">V.V.I</span>`,
     answer: `
       <p><b>Long hole stoping</b> is an open stoping method in which long parallel blast holes are drilled from a top drilling level or bottom level to break a large slice of ore. Broken ore is removed from drawpoints below the stope.</p>
       <p><b>Diagram:</b></p>
@@ -5337,7 +5337,7 @@ const qaData = [
     `
   },
   {
-    question: `4. Rock Burst - Causes and Prevention.`,
+    question: `4. Rock Burst - Causes and Prevention.<span class="corner-blink">V.V.I</span>`,
     answer: `
       <p><b>Rock burst</b> is sudden and violent failure of highly stressed rock in underground mine. Rock pieces are thrown out with great force and sound, like an explosion.</p>
       <p><b>Causes of rock burst:</b></p>
@@ -5374,7 +5374,7 @@ const qaData = [
     `
   },
   {
-    question: `5. Kolar Gold Mines - Problems of Deep Mining.`,
+    question: `5. Kolar Gold Mines - Problems of Deep Mining.<span class="corner-blink">V.V.I</span>`,
     answer: `
       <p>Kolar Gold Fields in Karnataka was one of the deepest gold mining areas of India. Workings went to more than 3 km depth. At such depth many technical and economic problems increased.</p>
       <p><b>Problems of deep mining at Kolar:</b></p>
@@ -5401,7 +5401,7 @@ const qaData = [
     `
   },
   {
-    question: `6. Comparative study between Coal Mining and Metal Mining.`,
+    question: `6. Comparative study between Coal Mining and Metal Mining.<span class="corner-blink">V.V.I</span>`,
     answer: `
         <div class="table-container">
             <table>
@@ -5490,7 +5490,7 @@ const qaData = [
     `
   },
   {
-    question: `7. Sampling Methods.`,
+    question: `7. Sampling Methods.<span class="corner-blink">V.V.I</span>`,
     answer: `
       <p><b>Sampling</b> is taking a small representative portion from a large mass of ore so that its analysis gives correct information about the whole ore body.</p>
       <p><b>Different methods of sampling are:</b></p>
@@ -5555,7 +5555,7 @@ const qaData = [
     `
   },
   {
-    question: `9. Assaying, Assay Value, Grade Value and Tenor.`,
+    question: `9. Assaying, Assay Value, Grade Value and Tenor.<span class="corner-blink">V.V.I</span>`,
     answer: `
       <p><b>Assaying:</b> Assaying is chemical or instrumental analysis of a sample to find quantity or percentage of valuable metal or mineral present in it.</p>
       <p><b>Assay value:</b> Assay value is metal content found by analysis of one particular sample. Example: one sample gives 2.8% Cu.</p>
@@ -5594,7 +5594,7 @@ const qaData = [
     `
   },
   {
-    question: `10. Numerical on Average Assay Value.`,
+    question: `10. Numerical on Average Assay Value.<span class="corner-blink">V.V.I</span>`,
     answer: `
       <p>When sample widths or lengths are different, average assay value is calculated by weighted average method.</p>
       <p><b>Formula:</b></p>
@@ -5647,7 +5647,7 @@ const qaData = [
     `
   },
   {
-    question: `11. Estimation of Ore Reserves.`,
+    question: `11. Estimation of Ore Reserves.<span class="corner-blink">V.V.I</span>`,
     answer: `
       <p><b>Ore reserve</b> is that part of mineral deposit which can be mined economically at present price and cost, after allowing for mining loss and dilution.</p>
       <p><b>Steps in estimation of ore reserves:</b></p>
